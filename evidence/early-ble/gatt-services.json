@@ -1,0 +1,81 @@
+[
+  {
+    "uuid": "c2e6fd00-e966-1000-8000-bef9c223df6a",
+    "characteristics": [
+      {
+        "uuid": "c2e6fd01-e966-1000-8000-bef9c223df6a",
+        "properties": [
+          "notify"
+        ]
+      },
+      {
+        "uuid": "c2e6fd04-e966-1000-8000-bef9c223df6a",
+        "properties": [
+          "write-without-response"
+        ]
+      },
+      {
+        "uuid": "c2e6fd02-e966-1000-8000-bef9c223df6a",
+        "properties": [
+          "write-without-response",
+          "write"
+        ]
+      },
+      {
+        "uuid": "c2e6fd05-e966-1000-8000-bef9c223df6a",
+        "properties": [
+          "notify"
+        ]
+      },
+      {
+        "uuid": "c2e6fd03-e966-1000-8000-bef9c223df6a",
+        "properties": [
+          "read",
+          "write",
+          "notify"
+        ]
+      }
+    ]
+  },
+  {
+    "uuid": "0000180f-0000-1000-8000-00805f9b34fb",
+    "characteristics": [
+      {
+        "uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+        "properties": [
+          "read",
+          "notify"
+        ]
+      }
+    ]
+  },
+  {
+    "uuid": "0000ae00-0000-1000-8000-00805f9b34fb",
+    "characteristics": [
+      {
+        "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+        "properties": [
+          "notify"
+        ]
+      },
+      {
+        "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+        "properties": [
+          "write-without-response"
+        ]
+      }
+    ]
+  },
+  {
+    "uuid": "00001800-0000-1000-8000-00805f9b34fb",
+    "characteristics": [
+      {
+        "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+        "properties": [
+          "read",
+          "write"
+        ]
+      }
+    ]
+  }
+]

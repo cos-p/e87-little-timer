@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Timer · E87 preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">A LITTLE TIME, ALL YOUR OWN</span><h1>Little Timer<span class="spark">✳</span></h1><p>Pick a time. Press play. Watch it go.</p></header>
+    <section class="stage" aria-label="Timer preview">
+      <div class="device-wrap"><div class="device"><div class="screen" id="screen" aria-label="360 by 360 pixel badge screen"><p class="loading">Waking up…</p></div></div>
+        <div class="hardware"><button id="button-next" title="Cycle choices; hold to cancel while timing" aria-label="Badge button 1: next or hold to cancel"></button><button id="button-action" title="Start, pause, resume or acknowledge" aria-label="Badge button 2: start or pause"></button></div>
+      </div>
+      <p class="caption"><span class="dot"></span> A tiny timer with a big sense of time</p>
+    </section>
+    <aside class="demo" aria-label="Preview controls">
+      <div><strong>Try it out</strong><p>These controls belong to the preview, not her timer.</p></div>
+      <label>Speed <select id="speed"><option value="1">Real time</option><option value="10">10× faster</option><option value="60">60× faster</option></select></label>
+      <button id="restart">Restart demo</button>
+      <span id="status" role="status">Loading timer…</span>
+    </aside>
+    <footer>Touch the screen or try the two side buttons.<br><span>Keyboard: arrows choose · space starts or pauses · hold Escape to cancel.</span></footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3084 @@
+{
+  "started_utc": "2026-11-13T16:00:48.684926+00:00",
+  "address": "AA:BB:CC:DD:EE:01",
+  "events": [
+    {
+      "time_utc": "2026-11-13T16:00:57.366543+00:00",
+      "kind": "connected"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.393260+00:00",
+      "kind": "read",
+      "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+      "hex": "453837"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.423246+00:00",
+      "kind": "read",
+      "uuid": "c2e6fd03-e966-1000-8000-bef9c223df6a",
+      "hex": "9e1bd24900000000000000000000000000000000"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.588223+00:00",
+      "kind": "read",
+      "uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+      "hex": ""
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.738260+00:00",
+      "kind": "write",
+      "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+      "hex": "009d80e519aa3a6ca6a34bedda5fedef4f"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.772998+00:00",
+      "kind": "notification",
+      "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+      "handle": 7,
+      "hex": "01cbfba2b4304573f9d0e2bc4bba1cd8fc"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.773099+00:00",
+      "kind": "write",
+      "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+      "hex": "0270617373"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.798154+00:00",
+      "kind": "notification",
+      "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+      "handle": 7,
+      "hex": "0037d6a6e25b15c4369982f513354769fa"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.798667+00:00",
+      "kind": "write",
+      "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+      "hex": "01620f98d8549fd1d6108465667f83b8dc"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.828156+00:00",
+      "kind": "notification",
+      "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+      "handle": 7,
+      "hex": "0270617373"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.828229+00:00",
+      "kind": "authenticated"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.828257+00:00",
+      "kind": "write",
+      "uuid": "c2e6fd02-e966-1000-8000-bef9c223df6a",
+      "hex": "9ec800c6010001"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.858148+00:00",
+      "kind": "notification",
+      "uuid": "c2e6fd01-e966-1000-8000-bef9c223df6a",
+      "handle": 13,
+      "hex": "9e7400c70d00016801680170017001e4070000"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.858207+00:00",
+      "kind": "qix_badge_info",
+      "hex": "9e7400c70d00016801680170017001e4070000"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.858243+00:00",
+      "kind": "write",
+      "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+      "hex": "fedcbac003000601ffffffff00ef"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.894883+00:00",
+      "kind": "notification",
+      "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+      "handle": 7,
+      "hex": "fedcba0003007d00010200200501000000000902aabbccddee010e0007040000000400000305000102060d030731300508000101000409000000050a0002008b110b68453979667365583655644b37724668150c6a6c5f73646b5f61633639375f7075626c697368050d0110021c081100aabbccddee0102120003130404051500000007ef"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.894994+00:00",
+      "kind": "query_result",
+      "name": "target_info_all",
+      "command": 3,
+      "sequence": 1,
+      "params_hex": "ffffffff00",
+      "status": 0,
+      "body_hex": "00010200200501000000000902aabbccddee010e0007040000000400000305000102060d030731300508000101000409000000050a0002008b110b68453979667365583655644b37724668150c6a6c5f73646b5f61633639375f7075626c697368050d0110021c081100aabbccddee0102120003130404051500000007"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.895029+00:00",
+      "kind": "write",
+      "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+      "hex": "fedcbac007000602ffffffffffef"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.933204+00:00",
+      "kind": "notification",
+      "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+      "handle": 7,
+      "hex": "fedcba000700380002ff0200001a02040000000000000000000000020000000000000000000000000405414c4c020600020900080a00000000000000020f00ef"
+    },
+    {
+      "time_utc": "2026-11-13T16:00:57.933306+00:00",
+      "kind": "query_result",
+      "name": "sys_info_public_all",
+      "command": 7,
+      "sequence": 2,
+      "params_hex": "ffffffffff",
+      "status": 0,
+      "body_hex": "0002ff0200001a02040000000000000000000000020000000000000000000000000405414c4c020600020900080a00000000000000020f00"
+    },
+    {
+      "time_utc": "2026-11-13T16:01:02.936259+00:00",
+      "kind": "disconnecting",
+      "connected": true
+    },
+    {
+      "time_utc": "2026-11-13T16:01:07.364692+00:00",
+      "kind": "disconnected"
+    }
+  ],
+  "services": [
+    {
+      "uuid": "00001800-0000-1000-8000-00805f9b34fb",
+      "handle": 1,
+      "characteristics": [
+        {
+          "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+          "handle": 2,
+          "properties": [
+            "read",
+            "write"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": [],
+          "read_hex": "453837"
+        }
+      ]
+    },
+    {
+      "uuid": "c2e6fd00-e966-1000-8000-bef9c223df6a",
+      "handle": 10,
+      "characteristics": [
+        {
+          "uuid": "c2e6fd02-e966-1000-8000-bef9c223df6a",
+          "handle": 11,
+          "properties": [
+            "write-without-response",
+            "write"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": []
+        },
+        {
+          "uuid": "c2e6fd03-e966-1000-8000-bef9c223df6a",
+          "handle": 16,
+          "properties": [
+            "read",
+            "write",
+            "notify"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 18,
+              "read_hex": "0000"
+            }
+          ],
+          "read_hex": "9e1bd24900000000000000000000000000000000"
+        },
+        {
+          "uuid": "c2e6fd04-e966-1000-8000-bef9c223df6a",
+          "handle": 19,
+          "properties": [
+            "write-without-response"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": []
+        },
+        {
+          "uuid": "c2e6fd05-e966-1000-8000-bef9c223df6a",
+          "handle": 21,
+          "properties": [
+            "notify"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 23,
+              "read_hex": "0000"
+            }
+          ]
+        },
+        {
+          "uuid": "c2e6fd01-e966-1000-8000-bef9c223df6a",
+          "handle": 13,
+          "properties": [
+            "notify"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 15,
+              "read_hex": "0000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uuid": "0000ae00-0000-1000-8000-00805f9b34fb",
+      "handle": 4,
+      "characteristics": [
+        {
+          "uuid": "0000ae02-0000-1000-8000-00805f9b34fb",
+          "handle": 7,
+          "properties": [
+            "notify"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 9,
+              "read_hex": "0000"
+            }
+          ]
+        },
+        {
+          "uuid": "0000ae01-0000-1000-8000-00805f9b34fb",
+          "handle": 5,
+          "properties": [
+            "write-without-response"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": []
+        }
+      ]
+    },
+    {
+      "uuid": "0000180f-0000-1000-8000-00805f9b34fb",
+      "handle": 24,
+      "characteristics": [
+        {
+          "uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+          "handle": 25,
+          "properties": [
+            "read",
+            "notify"
+          ],
+          "max_write_without_response_size": 20,
+          "descriptors": [
+            {
+              "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+              "handle": 27,
+              "read_hex": ""
+            }
+          ],
+          "read_hex": ""
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "name": "target_info_all",
+      "command": 3,
+      "sequence": 1,
+      "params_hex": "ffffffff00",
+      "status": 0,
+      "body_hex": "00010200200501000000000902aabbccddee010e0007040000000400000305000102060d030731300508000101000409000000050a0002008b110b68453979667365583655644b37724668150c6a6c5f73646b5f61633639375f7075626c697368050d0110021c081100aabbccddee0102120003130404051500000007"
+    },
+    {
+      "name": "sys_info_public_all",
+      "command": 7,
+      "sequence": 2,
+      "params_hex": "ffffffffff",
+      "status": 0,
+      "body_hex": "0002ff0200001a02040000000000000000000000020000000000000000000000000405414c4c020600020900080a00000000000000020f00"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "E87",
+      "rssi": -76,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -81,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -75,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -83,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -77,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -80,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -76,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -79,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -75,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -83,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -78,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    },
+    {
+      "name": "E87",
+      "rssi": -82,
+      "tx_power": null,
+      "services": [
+        "00001800-0000-1000-8000-00805f9b34fb",
+        "0000180f-0000-1000-8000-00805f9b34fb",
+        "0000ae00-0000-1000-8000-00805f9b34fb",
+        "0000fd00-0000-1000-8000-00805f9b34fb",
+        "c2e6fd00-e966-1000-8000-bef9c223df6a"
+      ],
+      "manufacturer_data": {
+        "0x6db3": "aabbccddee011606"
+      },
+      "service_data": {},
+      "details": {
+        "path": "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_01",
+        "props": {
+          "Address": "AA:BB:CC:DD:EE:01",
+          "AddressType": "public",
+          "Name": "E87",
+          "Alias": "E87",
+          "Appearance": 192,
+          "Paired": false,
+          "Bonded": false,
+          "Trusted": false,
+          "Blocked": false,
+          "LegacyPairing": false,
+          "CablePairing": false,
+          "Connected": false,
+          "UUIDs": [
+            "00001800-0000-1000-8000-00805f9b34fb",
+            "0000180f-0000-1000-8000-00805f9b34fb",
+            "0000ae00-0000-1000-8000-00805f9b34fb",
+            "0000fd00-0000-1000-8000-00805f9b34fb",
+            "c2e6fd00-e966-1000-8000-bef9c223df6a"
+          ],
+          "Adapter": "/org/bluez/hci0",
+          "ManufacturerData": {
+            "28083": "b'F\\x83\\x00\\x02\\xf2\\xac\\x16\\x06'"
+          },
+          "ServicesResolved": false,
+          "AdvertisingFlags": "b'\\x05'",
+          "RSSI": -76
+        }
+      }
+    }
+  ],
+  "qix_badge_info_hex": "9e7400c70d00016801680170017001e4070000",
+  "finished_utc": "2026-11-13T16:01:07.365311+00:00"
+}

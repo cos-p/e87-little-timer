@@ -1,0 +1,22 @@
+# Local-only material (working notes, per-version bundles, photo originals). See archive/INDEX.md.
+archive/
+
+# Third-party checkouts fetched by timer/scripts/setup.sh (JieLi SDK is not redistributable)
+vendor/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Build output, including firmware images that link JieLi proprietary libraries
+timer/build/
+timer/preview/timer.wasm
+*.ufw
+*.bin
+
+# Captures and scratch
+captures/
+*.log.tmp
+.DS_Store

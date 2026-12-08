@@ -1,0 +1,51 @@
+./.venv/lib/python3.14/site-packages/bleak/backends/bluezdbus/client.py:696: UserWarning: Using default MTU value. Call _acquire_mtu() or set _mtu_size first to avoid this warning.
+  warnings.warn(
+2026-11-13 15:39:56,489 INFO e87_badge.client: Connect attempt 1/3: connected, MTU=23
+2026-11-13 15:39:56,521 INFO e87_badge.client: Subscribed to notifications on 0000ae02-0000-1000-8000-00805f9b34fb
+2026-11-13 15:39:56,551 INFO e87_badge.client: Subscribed to notifications on c2e6fd01-e966-1000-8000-bef9c223df6a
+2026-11-13 15:39:56,581 INFO e87_badge.client: Subscribed to notifications on c2e6fd03-e966-1000-8000-bef9c223df6a
+2026-11-13 15:39:56,611 INFO e87_badge.client: Subscribed to notifications on c2e6fd05-e966-1000-8000-bef9c223df6a
+2026-11-13 15:39:56,711 INFO e87_badge.auth: Auth: starting Jieli RCSP crypto handshake
+2026-11-13 15:39:56,711 INFO e87_badge.auth: Auth TX: [0x00, rand*16]
+2026-11-13 15:39:56,731 INFO e87_badge.auth: Auth RX: 012259288054520b18dccd7c58dde2f14f
+2026-11-13 15:39:56,731 INFO e87_badge.auth: Auth TX: [0x02, "pass"]
+2026-11-13 15:39:56,766 INFO e87_badge.auth: Auth RX challenge: 004c65ff6057414de7f5ad20dcccec0286
+2026-11-13 15:39:56,767 INFO e87_badge.auth: Auth TX encrypted: 837e5c36884402101d51f7448cf9cb6e
+2026-11-13 15:39:56,791 INFO e87_badge.auth: Auth SUCCESS: 0270617373
+2026-11-13 15:39:56,809 INFO e87_badge.media.image: Encoded JPEG: quality=88 size=5229 bytes
+2026-11-13 15:39:56,809 INFO e87_badge.protocol: Upload: payload is 5229 bytes, extension=.jpg
+2026-11-13 15:39:56,809 INFO e87_badge.protocol: Phase 1: cmd 0x06 (reset auth flag)
+2026-11-13 15:39:56,809 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x06 len=3
+2026-11-13 15:39:56,836 INFO e87_badge.protocol: cmd 0x06 acked
+2026-11-13 15:39:56,836 INFO e87_badge.protocol: Phase 2: FD02 control writes
+2026-11-13 15:39:57,078 INFO e87_badge.protocol: Phase 3: cmd 0x03 (device info, best-effort)
+2026-11-13 15:39:57,078 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x03 len=6
+2026-11-13 15:39:57,107 INFO e87_badge.protocol: Phase 4: cmd 0x07 (device config, best-effort)
+2026-11-13 15:39:57,107 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x07 len=6
+2026-11-13 15:39:57,149 INFO e87_badge.protocol: Phase 5: FD02 bootstrap
+2026-11-13 15:39:57,571 INFO e87_badge.protocol: Device ready signal received
+2026-11-13 15:39:57,571 INFO e87_badge.protocol: Phase 6: cmd 0x21 (begin upload)
+2026-11-13 15:39:57,571 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x21 len=2
+2026-11-13 15:39:57,901 INFO e87_badge.protocol: Phase 7: cmd 0x27 (transfer params)
+2026-11-13 15:39:57,901 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x27 len=7
+2026-11-13 15:39:57,931 INFO e87_badge.protocol: Phase 8: cmd 0x1b (file metadata)
+2026-11-13 15:39:57,934 INFO e87_badge.protocol: Whole-file CRC-16/XMODEM = 0x97ca, temp name = 7034fd.jpg
+2026-11-13 15:39:57,934 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x1b len=20
+2026-11-13 15:39:58,127 INFO e87_badge.protocol: Device chunk-size hint from 0x1b ack: 490
+2026-11-13 15:39:58,127 INFO e87_badge.protocol: Phase 9: data transfer (chunk=490)
+2026-11-13 15:39:58,127 INFO e87_badge.protocol: Total: 5229 bytes, 11 chunks
+2026-11-13 15:39:58,127 INFO e87_badge.protocol: Window ack #80: status=0x00 winSize=3920 nextOffset=490
+2026-11-13 15:39:58,128 INFO e87_badge.protocol: Data chunk 1/11 seq=0x06 slot=0 crc=0xa82c (490/5229 bytes)
+2026-11-13 15:39:58,133 INFO e87_badge.protocol: Data chunk 8/11 seq=0x0d slot=7 crc=0x7bc7 (3920/5229 bytes)
+2026-11-13 15:39:58,133 INFO e87_badge.protocol: Window done: 8 chunks, 3920 bytes (total 3920/5229)
+2026-11-13 15:39:58,457 INFO e87_badge.protocol: Window ack #81: status=0x00 winSize=3920 nextOffset=4410
+2026-11-13 15:39:58,459 INFO e87_badge.protocol: Window done: 2 chunks, 819 bytes (total 4739/5229)
+2026-11-13 15:39:58,486 INFO e87_badge.protocol: Window ack #82: status=0x00 winSize=490 nextOffset=0
+2026-11-13 15:39:58,486 INFO e87_badge.protocol: Data chunk 11/11 seq=0x10 slot=0 crc=0xea06 (5229/5229 bytes)
+2026-11-13 15:39:58,487 INFO e87_badge.protocol: Window done: 1 chunks, 490 bytes (total 5229/5229)
+2026-11-13 15:39:58,561 INFO e87_badge.protocol: RX cmd 0x20 (FILE_COMPLETE) seq=83
+2026-11-13 15:39:58,561 INFO e87_badge.protocol: TX FE flag=0x00 cmd=0x20 len=42
+2026-11-13 15:39:58,562 INFO e87_badge.protocol: Sent path response
+2026-11-13 15:39:58,756 INFO e87_badge.protocol: RX cmd 0x1c (SESSION_CLOSE): body=5400 deviceSeq=84 status=0x00
+2026-11-13 15:39:58,756 INFO e87_badge.protocol: TX FE flag=0x00 cmd=0x1c len=2
+2026-11-13 15:39:58,756 INFO e87_badge.protocol: Upload complete

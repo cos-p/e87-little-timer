@@ -1,0 +1,43 @@
+{
+  "investigation_date": "2026-11-13",
+  "sources": [
+    {
+      "repository": "https://github.com/ElectronicCats/jieli-ble-badge-research",
+      "revision": "1802a8860d87f02c4c8562721f49ee85f1031dce"
+    },
+    {
+      "repository": "https://github.com/hybridherbst/web-bluetooth-e87",
+      "revision": "9e8ba39f48ffb7ef447847b5bf35afc4fe522ed3"
+    },
+    {
+      "repository": "https://github.com/Jieli-Tech/WeChat-Mini-Program-OTA",
+      "revision": "6db11194ba53e9f0caf08321bbbd683a7d904d60"
+    },
+    {
+      "repository": "https://github.com/Jieli-Tech/Android-JL_Health",
+      "revision": "ba19b04e286dd116a4e8bae1779878404c1dad04",
+      "file": "libs/JL/jl_rcsp_V0.8.0_705-release.aar",
+      "git_blob": "1bb9afe50bb6a10f09678a9d4d1dfee861cb6b4c",
+      "sha256": "e894cc55b68e319ba8b0a1218d2087b81b3ddc09f6ac62751385352d99e7c84c",
+      "chip_class_sha256": "7d70397f1c191e28d863ddae6131851d5b345a9a02a52fdca85311dbf27dba40"
+    }
+  ],
+  "sha256": {
+    "hardware-evidence/ble-inventory-first.json": "eec915fb6efe771723e34bd554646ca2dce58812c01c49c3139f7624bf83944d",
+    "hardware-evidence/ble-inventory-second.json": "d783b7af559f3465d928e50a84cc38879ce484e7298132c169418aea17c17f6f",
+    "hardware-evidence/ble-inventory-third.json": "c7e6622da494270a5b627346c51ec4fba3145bd91a942fdab159ab1ff41552c1",
+    "hardware-evidence/ble-inventory.json": "701b9d9ec3b46ad988cfb822ad17d5cbdcda75647b688215094784e9a20cdc06",
+    "hardware-evidence/ble-probe-final.log": "970802a8951ea81371d122492c17c911b99f0c0d333e46a45614cc69cc6eed77",
+    "hardware-evidence/ble-probe-first.log": "1a57f3c83f9dce9bd6433df8d87378e8f4d60984464966a27973fa4c6aee2cb8",
+    "hardware-evidence/ble-probe-second.log": "3d892356dc7b0ecbc90f2eeecf2fc16b7b306018b48187c600e009595238514b",
+    "hardware-evidence/ble-probe-third.log": "2c01cb6a5ee03d17222d64721f43f96d6bd52dc7498ddd1a15588d87f9f98e7e",
+    "hardware-evidence/bluez-device-info.txt": "36bfc5f6465a809648b20a6b516809394c4c844a15cca12358072d86518d2287",
+    "hardware-evidence/decoded.json": "bd91a86363c0c907737c99599ecd3af69e3b172d59e4bffc134ac33517dc8f22",
+    "hardware-evidence/jieli-chip-constants.json": "89f5f892780eb84cfb860221d40a3b31d593280941fb1fd06abfa3c557a554b6",
+    "hardware-evidence/official-sdk-decoded.json": "028b59568fe8c487c47fd53f827ee9726b8972c28fb594ab66cd2b0c5d5dfc83",
+    "hardware-evidence/usb-enumeration.txt": "50e99d67c9ca0f65d8ca6cdcfade790c5bfec29fd4676c37948e2b93914e6e5a",
+    "probe_hardware.py": "cc2bb0ee02ec19183467f001f5dd55c52e913b5c29620694b215b54d82b51743",
+    "decode_hardware.py": "81b21bcd72a73db2269cf68803500fa9d6d8ae3af2e4afc8aa049d3e47a07f35",
+    "hardware.md": "f104934ec69fc9f353ccd233855be984fc239dac14c2768f26af15cf8735834c"
+  }
+}

@@ -1,0 +1,21 @@
+Device AA:BB:CC:DD:EE:01 (public)
+	Name: E87
+	Alias: E87
+	Appearance: 0x00c0 (192)
+	Paired: no
+	Bonded: no
+	Trusted: no
+	Blocked: no
+	Connected: no
+	LegacyPairing: no
+	CablePairing: no
+	UUID: Generic Access Profile    (00001800-0000-1000-8000-00805f9b34fb)
+	UUID: Battery Service           (0000180f-0000-1000-8000-00805f9b34fb)
+	UUID: Unknown                   (0000ae00-0000-1000-8000-00805f9b34fb)
+	UUID: Unknown                   (0000fd00-0000-1000-8000-00805f9b34fb)
+	UUID: Vendor specific           (c2e6fd00-e966-1000-8000-bef9c223df6a)
+	ManufacturerData.Key: 0x6db3 (28083)
+	ManufacturerData.Value:
+  aa bb cc dd ee 01 16 06                          ........        
+	AdvertisingFlags:
+  05                                               .               

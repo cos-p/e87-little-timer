@@ -1,0 +1,58 @@
+[
+  {
+    "name": "JL_CHIP_FLAG_692X_AI_SOUNDBOX",
+    "value": 0
+  },
+  {
+    "name": "JL_CHIP_FLAG_692X_ST_SOUNDBOX",
+    "value": 1
+  },
+  {
+    "name": "JL_CHIP_FLAG_693X_TWS_HEADSET",
+    "value": 2
+  },
+  {
+    "name": "JL_CHIP_FLAG_695X_CHARGINGBIN",
+    "value": 3
+  },
+  {
+    "name": "JL_CHIP_FLAG_697X_TWS_HEADSET",
+    "value": 4
+  },
+  {
+    "name": "JL_CHIP_FLAG_696X_SOUNDBOX",
+    "value": 5
+  },
+  {
+    "name": "JL_CHIP_FLAG_696X_TWS_SOUNDBOX",
+    "value": 6
+  },
+  {
+    "name": "JL_CHIP_FLAG_695X_SOUND_CARD",
+    "value": 7
+  },
+  {
+    "name": "JL_CHIP_FLAG_695X_WATCH",
+    "value": 8
+  },
+  {
+    "name": "JL_CHIP_FLAG_701X_WATCH",
+    "value": 9
+  },
+  {
+    "name": "JL_CHIP_FLAG_MANIFEST_EARPHONE",
+    "value": 10
+  },
+  {
+    "name": "JL_CHIP_FLAG_MANIFEST_SOUNDBOX",
+    "value": 11
+  },
+  {
+    "name": "JL_COLOR_SCREEN_CHARGING_CASE",
+    "value": 12
+  },
+  {
+    "name": "JL_CHIP_FLAG_707N_WATCH",
+    "value": 13
+  }
+]

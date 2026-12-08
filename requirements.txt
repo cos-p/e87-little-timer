@@ -1,0 +1,27 @@
+# Python dependencies for tools/ and timer/scripts/ (Python 3.10+; tested on 3.14).
+#   python -m venv .venv && .venv/bin/pip install -r requirements.txt
+#
+# Bluetooth (tools/, timer/scripts/preflight_flash.py, tools/upload/)
+bleak>=3.1
+dbus-fast>=2; sys_platform == "linux"
+cryptography>=42        # required by qix_ble (RCSP authentication)
+
+# Firmware build helpers (timer/scripts/make_ro_font.py)
+pillow>=10
+
+# Tests (timer/tests/integration also run with plain `python -m unittest`)
+pytest>=8
+pytest-asyncio>=0.23    # patches/e87_badge/test_window_requests.py
+
+# Not on PyPI; install from source checkouts after the lines above:
+#
+# qix_ble: Qix/RCSP client used by tools/upload/ and timer/scripts/preflight_flash.py.
+#   bash timer/scripts/setup.sh    # clones ElectronicCats/jieli-ble-badge-research into vendor/
+#   .venv/bin/pip install -e vendor/jieli-ble-badge-research/tools/qix-ble
+#
+# e87_badge: stock-firmware client used by tools/probe_hardware.py and
+# tools/test_persistent_session.py, with the local window-request fix applied:
+#   git clone https://github.com/jumpingmushroom/e87_badge vendor/e87_badge
+#   git -C vendor/e87_badge checkout 50cc4a60f7d5527c393702fd8115f397122851f7
+#   git -C vendor/e87_badge apply ../../patches/e87_badge/0001-honor-requested-windows.patch
+#   .venv/bin/pip install -e vendor/e87_badge

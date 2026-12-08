@@ -1,0 +1,46 @@
+./.venv/lib/python3.14/site-packages/bleak/backends/bluezdbus/client.py:696: UserWarning: Using default MTU value. Call _acquire_mtu() or set _mtu_size first to avoid this warning.
+  warnings.warn(
+2026-11-13 15:34:47,200 INFO e87_badge.client: Connect attempt 1/3: connected, MTU=23
+2026-11-13 15:34:47,233 INFO e87_badge.client: Subscribed to notifications on 0000ae02-0000-1000-8000-00805f9b34fb
+2026-11-13 15:34:47,263 INFO e87_badge.client: Subscribed to notifications on c2e6fd01-e966-1000-8000-bef9c223df6a
+2026-11-13 15:34:47,293 INFO e87_badge.client: Subscribed to notifications on c2e6fd03-e966-1000-8000-bef9c223df6a
+2026-11-13 15:34:47,324 INFO e87_badge.client: Subscribed to notifications on c2e6fd05-e966-1000-8000-bef9c223df6a
+2026-11-13 15:34:47,424 INFO e87_badge.auth: Auth: starting Jieli RCSP crypto handshake
+2026-11-13 15:34:47,425 INFO e87_badge.auth: Auth TX: [0x00, rand*16]
+2026-11-13 15:34:47,458 INFO e87_badge.auth: Auth RX: 017ac5233b5d7efd8217e46ee43e3f9380
+2026-11-13 15:34:47,458 INFO e87_badge.auth: Auth TX: [0x02, "pass"]
+2026-11-13 15:34:47,504 INFO e87_badge.auth: Auth RX challenge: 00cce78e11aaae2748481493a5d0777632
+2026-11-13 15:34:47,505 INFO e87_badge.auth: Auth TX encrypted: 5407b8c70de0b2ea702f1f5772d7aaee
+2026-11-13 15:34:47,533 INFO e87_badge.auth: Auth SUCCESS: 0270617373
+2026-11-13 15:34:47,553 INFO e87_badge.media.image: Encoded JPEG: quality=88 size=1474 bytes
+2026-11-13 15:34:47,553 INFO e87_badge.protocol: Upload: payload is 1474 bytes, extension=.jpg
+2026-11-13 15:34:47,553 INFO e87_badge.protocol: Phase 1: cmd 0x06 (reset auth flag)
+2026-11-13 15:34:47,553 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x06 len=3
+2026-11-13 15:34:47,578 INFO e87_badge.protocol: cmd 0x06 acked
+2026-11-13 15:34:47,578 INFO e87_badge.protocol: Phase 2: FD02 control writes
+2026-11-13 15:34:47,820 INFO e87_badge.protocol: Phase 3: cmd 0x03 (device info, best-effort)
+2026-11-13 15:34:47,820 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x03 len=6
+2026-11-13 15:34:47,850 INFO e87_badge.protocol: Phase 4: cmd 0x07 (device config, best-effort)
+2026-11-13 15:34:47,850 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x07 len=6
+2026-11-13 15:34:47,892 INFO e87_badge.protocol: Phase 5: FD02 bootstrap
+2026-11-13 15:34:48,329 INFO e87_badge.protocol: Device ready signal received
+2026-11-13 15:34:48,329 INFO e87_badge.protocol: Phase 6: cmd 0x21 (begin upload)
+2026-11-13 15:34:48,329 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x21 len=2
+2026-11-13 15:34:48,659 INFO e87_badge.protocol: Phase 7: cmd 0x27 (transfer params)
+2026-11-13 15:34:48,659 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x27 len=7
+2026-11-13 15:34:48,688 INFO e87_badge.protocol: Phase 8: cmd 0x1b (file metadata)
+2026-11-13 15:34:48,689 INFO e87_badge.protocol: Whole-file CRC-16/XMODEM = 0xaaea, temp name = d09c96.jpg
+2026-11-13 15:34:48,689 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x1b len=20
+2026-11-13 15:34:48,884 INFO e87_badge.protocol: Device chunk-size hint from 0x1b ack: 490
+2026-11-13 15:34:48,884 INFO e87_badge.protocol: Phase 9: data transfer (chunk=490)
+2026-11-13 15:34:48,884 INFO e87_badge.protocol: Total: 1474 bytes, 4 chunks
+2026-11-13 15:34:48,884 INFO e87_badge.protocol: Window ack #77: status=0x00 winSize=3920 nextOffset=490
+2026-11-13 15:34:48,885 INFO e87_badge.protocol: Data chunk 1/4 seq=0x06 slot=0 crc=0x6a7d (490/1474 bytes)
+2026-11-13 15:34:48,886 INFO e87_badge.protocol: Window done: 3 chunks, 984 bytes (total 984/1474)
+2026-11-13 15:34:48,929 INFO e87_badge.protocol: Window ack #78: status=0x00 winSize=490 nextOffset=0
+2026-11-13 15:34:48,929 WARNING e87_badge.protocol: Badge re-requested offset 0 after we already sent the full file; ignoring to avoid infinite loop
+2026-11-13 15:34:51,944 INFO e87_badge.protocol: Window ack #79: status=0x00 winSize=490 nextOffset=0
+2026-11-13 15:34:51,944 WARNING e87_badge.protocol: Badge re-requested offset 0 after we already sent the full file; ignoring to avoid infinite loop
+2026-11-13 15:35:21,951 INFO e87_badge.protocol: TX FE flag=0xc0 cmd=0x1c len=2
+2026-11-13 15:35:21,951 WARNING e87_badge.protocol: Failed to send abort 0x1C (no window ack at 984/1474 bytes); continuing: Service Discovery has not been performed yet
+2026-11-13 15:35:21,951 ERROR e87: text failed: no window ack or completion within 30s (984/1474 bytes sent so far)

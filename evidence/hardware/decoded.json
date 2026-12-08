@@ -1,0 +1,152 @@
+{
+  "source": "ble-inventory.json",
+  "target_tlvs": [
+    {
+      "type": 0,
+      "hex": "20",
+      "length": 1
+    },
+    {
+      "type": 1,
+      "hex": "00000000",
+      "length": 4
+    },
+    {
+      "type": 2,
+      "hex": "aabbccddee010e00",
+      "length": 8
+    },
+    {
+      "type": 4,
+      "hex": "000000040000",
+      "length": 6
+    },
+    {
+      "type": 5,
+      "hex": "0001",
+      "length": 2
+    },
+    {
+      "type": 6,
+      "hex": "0d",
+      "length": 1
+    },
+    {
+      "type": 7,
+      "hex": "3130",
+      "length": 2
+    },
+    {
+      "type": 8,
+      "hex": "00010100",
+      "length": 4
+    },
+    {
+      "type": 9,
+      "hex": "000000",
+      "length": 3
+    },
+    {
+      "type": 10,
+      "hex": "0002008b",
+      "length": 4
+    },
+    {
+      "type": 11,
+      "hex": "68453979667365583655644b37724668",
+      "length": 16
+    },
+    {
+      "type": 12,
+      "hex": "6a6c5f73646b5f61633639375f7075626c697368",
+      "length": 20
+    },
+    {
+      "type": 13,
+      "hex": "0110021c",
+      "length": 4
+    },
+    {
+      "type": 17,
+      "hex": "00aabbccddee01",
+      "length": 7
+    },
+    {
+      "type": 18,
+      "hex": "00",
+      "length": 1
+    },
+    {
+      "type": 19,
+      "hex": "0404",
+      "length": 2
+    },
+    {
+      "type": 21,
+      "hex": "00000007",
+      "length": 4
+    }
+  ],
+  "system_tlvs": [
+    {
+      "type": 0,
+      "hex": "00",
+      "length": 1
+    },
+    {
+      "type": 2,
+      "hex": "04000000000000000000000002000000000000000000000000",
+      "length": 25
+    },
+    {
+      "type": 5,
+      "hex": "414c4c",
+      "length": 3
+    },
+    {
+      "type": 6,
+      "hex": "00",
+      "length": 1
+    },
+    {
+      "type": 9,
+      "hex": "00",
+      "length": 1
+    },
+    {
+      "type": 10,
+      "hex": "00000000000000",
+      "length": 7
+    },
+    {
+      "type": 15,
+      "hex": "00",
+      "length": 1
+    }
+  ],
+  "identity": {
+    "protocol_version": "V2.0",
+    "firmware_version_field": "V_0.0.0.1",
+    "bootloader_version_field": "V_3.1.3.0",
+    "sdk_type": 13,
+    "sdk_type_name": "JL_CHIP_FLAG_707N_WATCH",
+    "uid": 2,
+    "pid": 139,
+    "sdk_default_vid_not_transmitted": 1494,
+    "project_code": "jl_sdk_ac697_publish",
+    "rcsp_send_mtu": 272,
+    "rcsp_receive_mtu": 540
+  },
+  "screen": {
+    "width": 360,
+    "height": 360,
+    "picture_width": 368,
+    "picture_height": 368,
+    "memory_raw": 2020,
+    "memory_units": "not established by wire format"
+  },
+  "battery": {
+    "mode_raw": 0,
+    "reported_percent": 37
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "e87-internal.pdf",
+    "source_exhibit": "https://fccid.io/2BTHH-E87/Internal-Photos/Internal-Photographs-8880513",
+    "download_url": "https://fccid.io/m/3aed6dffddddf5bac1fbc45f6922d17a8fc8f709e4151936493369cc215ba2e1.pdf",
+    "sha256": "3aed6dffddddf5bac1fbc45f6922d17a8fc8f709e4151936493369cc215ba2e1",
+    "bytes": 487221,
+    "retrieved_utc": "2026-11-13T17:18:45.664008+00:00"
+  },
+  {
+    "file": "e87-external.pdf",
+    "source_exhibit": "https://fccid.io/2BTHH-E87/External-Photos/External-Photographs-8880511",
+    "download_url": "https://fccid.io/m/30e881bbb92640692223747856b03f4c8f1392fcd5c536b2bd8da02bef4f8926.pdf",
+    "sha256": "30e881bbb92640692223747856b03f4c8f1392fcd5c536b2bd8da02bef4f8926",
+    "bytes": 563855,
+    "retrieved_utc": "2026-11-13T17:18:45.664522+00:00"
+  },
+  {
+    "file": "e87-models.pdf",
+    "source_exhibit": "https://fccid.io/2BTHH-E87/Letter/Letter-of-Model-Difference-8880509",
+    "download_url": "https://fccid.io/m/10dac334450e20ce04f971cba5d0bbed117c1d05412678d82f1f3acbba801641.pdf",
+    "sha256": "10dac334450e20ce04f971cba5d0bbed117c1d05412678d82f1f3acbba801641",
+    "bytes": 160413,
+    "retrieved_utc": "2026-11-13T17:18:45.664708+00:00"
+  }
+]

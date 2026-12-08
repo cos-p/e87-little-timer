@@ -1,0 +1,2 @@
+2026-11-13 15:36:39,722 WARNING e87_badge.client: Scanner did not surface AA:BB:CC:DD:EE:01; passing MAC directly to BleakClient
+2026-11-13 15:36:39,722 ERROR e87: text failed: could not connect to badge: 'str' object has no attribute 'details'
